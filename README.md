@@ -23,7 +23,7 @@ Deliberately not an autopilot: every gate is a place a human says yes.
 - an execution engine (stage state machine, gate transitions, artifact persistence)
 - a reasoning-asset source (identity, product context, prompts, rubrics) kept separate from execution
 - a knowledge base that records *how* decisions were actually made, not just what was decided
-- an observatory dashboard — pipeline DAG, run drill-downs, freshness and integrity rules, LLM cost
+- an observability dashboard — pipeline DAG, run drill-downs, freshness and integrity rules, LLM cost
 
 **2. Agentic operations** — a versioned control plane for long-running agents: profiles, skills,
 distribution policies, runbooks. Behavior lives in `SKILL.md` contracts rather than in code, which
@@ -57,7 +57,7 @@ Built to be read as much as run.
 | [**pm-intelligence-engine**](https://github.com/jack-h-park/pm-intelligence-engine) | 7-stage PM decision workflow engine — typed stages, human gates, provider-neutral LLM wiring |
 | [**jackhpark-studio**](https://github.com/jack-h-park/jackhpark-studio) | Portfolio platform — Next.js 15, Notion CMS, production RAG chat, Langfuse + PostHog observability |
 | [**stock-trading-skills**](https://github.com/jack-h-park/stock-trading-skills) | Skill-first agentic brokerage trading layer — strategy, guardrails, provider adapters |
-| [**stock-portfolio-observatory**](https://github.com/jack-h-park/stock-portfolio-observatory) | Read-only portfolio monitoring dashboard for KR/US investment data |
+| [**personal-finance-observatory**](https://github.com/jack-h-park/personal-finance-observatory) | Local-first personal finance dashboard — assets, cash flow, KR/US tax records and planning |
 | [**react-notion-x**](https://github.com/jack-h-park/react-notion-x) | Fork of the React renderer for Notion, used by the portfolio stack |
 
 Much of the PM intelligence and agent-operations work lives in private repositories. Happy to walk
