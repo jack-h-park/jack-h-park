@@ -16,14 +16,16 @@ versioned documents; code is added only where it earns its place.
 ### What I'm building
 
 **1. A PM intelligence system** — a multi-repo stack that runs a `SENSE → DECIDE → LEARN` loop.
-Signals come in through an API, pass through a 7-stage analysis workflow with multi-agent persona
-evaluation and human gates at each decision boundary, and land as durable decision artifacts.
-Deliberately not an autopilot: every gate is a place a human says yes.
+Outside material is curated into Insights. When one raises a real product question, I ask for a
+decision, and it goes through a 7-stage workflow: four persona evaluations, human decision
+gates, and a written record at the end. Deliberately not an autopilot: a person starts every
+run, and direction, evaluation, and routing stay human decisions.
 
 - an execution engine (stage state machine, gate transitions, artifact persistence)
 - a reasoning-asset source (identity, product context, prompts, rubrics) kept separate from execution
 - a knowledge base that records *how* decisions were actually made, not just what was decided
-- an observatory dashboard — pipeline DAG, run drill-downs, freshness and integrity rules, LLM cost
+- PM Console, one place to see what is waiting for a decision, how each run went, whether the
+  data is fresh, and what the models cost
 
 **2. Agentic operations** — a versioned control plane for long-running agents: profiles, skills,
 distribution policies, runbooks. Behavior lives in `SKILL.md` contracts rather than in code, which
@@ -57,7 +59,7 @@ Built to be read as much as run.
 | [**pm-intelligence-engine**](https://github.com/jack-h-park/pm-intelligence-engine) | 7-stage PM decision workflow engine — typed stages, human gates, provider-neutral LLM wiring |
 | [**jackhpark-studio**](https://github.com/jack-h-park/jackhpark-studio) | Portfolio platform — Next.js 15, Notion CMS, production RAG chat, Langfuse + PostHog observability |
 | [**stock-trading-skills**](https://github.com/jack-h-park/stock-trading-skills) | Skill-first agentic brokerage trading layer — strategy, guardrails, provider adapters |
-| [**stock-portfolio-observatory**](https://github.com/jack-h-park/stock-portfolio-observatory) | Read-only portfolio monitoring dashboard for KR/US investment data |
+| [**personal-finance-observatory**](https://github.com/jack-h-park/personal-finance-observatory) | Local-first personal finance dashboard — assets, cash flow, and US/Korean tax records and planning. Public code, private data |
 | [**react-notion-x**](https://github.com/jack-h-park/react-notion-x) | Fork of the React renderer for Notion, used by the portfolio stack |
 
 Much of the PM intelligence and agent-operations work lives in private repositories. Happy to walk
